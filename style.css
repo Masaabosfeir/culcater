@@ -1,0 +1,39 @@
+section{
+    width:51vh;
+    height:70vh;
+    background-color: rgb(55,69,90);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius:4%;
+    gap: 5px;
+
+}
+.Account{
+    width:45vh;
+    height:10vh;
+    background-color: rgb(199,217,232);
+    margin-left:1.5rem;
+    border-radius:6%;
+
+}
+Button{
+ width:5rem;
+ height: 5rem;
+ border-radius:20%;
+ font-size:x-large;
+ margin-left:15px;
+ margin-top: 20px;
+font-size:50px;
+}
+.equal{
+    background-color:rgb(255, 140, 26);
+}
+.text{
+    width:40px ;
+}
+button:hover{
+    color:white ;
+    background-color: rgb(199,217,232);
+}
